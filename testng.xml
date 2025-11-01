@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MySuite">
+    <parameter name="Browser" value="${browser}"/>
+    <test name="MyTests">
+        <classes>
+            <class name="javatests.FirstTest"/>
+            <class name="javatests.OpenOrangehrm"/>
+            <!-- Add more classes here -->
+        </classes>
+    </test>
+</suite>
