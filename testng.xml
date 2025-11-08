@@ -6,6 +6,7 @@
         <classes>
             <class name="javatests.FirstTest"/>
             <class name="javatests.OpenOrangehrm"/>
+            <class name="javatests.Amazon"/>
             <!-- Add more classes here -->
         </classes>
     </test>
